@@ -123,7 +123,7 @@ Changes:
 
 ## Known placeholders to replace before sharing with real prospects
 - Contact form (`#contact`) is fully wired and live — Formspree endpoint connected, see v9 above.
-- Footer email (`hello@routedparts.com`) — swap for the real inbox once set up.
+- Footer email (`sales@routedparts.com`) — updated 2026-10-30 from hello@ to the Microsoft 365 sales inbox.
 - Founder bio / About section is minimal — fill in once ready.
 
 ## Hosting

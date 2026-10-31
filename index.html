@@ -723,7 +723,7 @@
     </div>
     <div class="foot-bottom">
       <span>© <span id="year"></span> Routed. Marietta, GA.</span>
-      <span>hello@routedparts.com</span>
+      <span>sales@routedparts.com</span>
     </div>
   </div>
 </footer>
@@ -845,12 +845,12 @@
           form.reset();
         } else {
           return response.json().then(function(body){
-            var msg = (body && body.errors && body.errors.length) ? body.errors.map(function(x){ return x.message; }).join(', ') : 'Something went wrong — please try again or email hello@routedparts.com.';
+            var msg = (body && body.errors && body.errors.length) ? body.errors.map(function(x){ return x.message; }).join(', ') : 'Something went wrong — please try again or email sales@routedparts.com.';
             showStatus('error', ICON_WARN + '<span>' + msg + '</span>');
           });
         }
       }).catch(function(){
-        showStatus('error', ICON_WARN + '<span>Something went wrong — please try again or email hello@routedparts.com.</span>');
+        showStatus('error', ICON_WARN + '<span>Something went wrong — please try again or email sales@routedparts.com.</span>');
       }).finally(function(){
         submitBtn.disabled = false;
         submitBtn.textContent = 'Send Request';
