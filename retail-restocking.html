@@ -294,6 +294,16 @@
   .step .body{padding-top:4px;}
   .step .body h3{margin-bottom:3px;font-size:17px;}
   .step .body p{margin:0;}
+  .onboarding-note{margin:22px 0 0 51px;padding:18px 20px;border:1px solid rgba(var(--accent-soft-rgb),0.45);border-left:5px solid var(--accent);border-radius:var(--radius);background:rgba(var(--accent-soft-rgb),0.07);}
+  .onboarding-note h3{margin:0 0 6px;font-size:17px;}
+  .onboarding-note p{margin:0;}
+  .destination-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px;}
+  .destination-tag{color:#fff;font-size:12px;font-weight:700;line-height:1;padding:7px 9px;border-radius:999px;}
+  .destination-tag.blue{background:#2563eb;}
+  .destination-tag.orange{background:#ea580c;}
+  .destination-tag.green{background:#15803d;}
+  .destination-tag.purple{background:#7c3aed;}
+  @media (max-width:639px){ .onboarding-note{margin-left:0;} }
 
   /* POD demo — functional UI, keeps card treatment */
   .pod-demo{background:var(--bg-alt);border:1px solid rgba(var(--accent-soft-rgb),0.35);border-radius:var(--radius);padding:26px;}
@@ -430,11 +440,11 @@
     <div class="steps reveal">
       <div class="step">
         <svg class="step-pin" viewBox="0 0 24 24"><path d="M12 22s8-8.58 8-13.5A8 8 0 1 0 4 8.5C4 13.42 12 22 12 22Z"/><text x="12" y="11.5" text-anchor="middle" font-size="9.5" font-weight="700">1</text></svg>
-        <div class="body"><h3>Route &amp; contract setup</h3><p>We map your stores and frequency, and agree on a performance-based rate.</p></div>
+        <div class="body"><h3>Route, contract &amp; staging setup</h3><p>We map your stores and frequency, agree on a performance-based rate, and establish a compact transfer point at each location with labeled inbound and outbound totes and color-coded destination tags.</p></div>
       </div>
       <div class="step">
         <svg class="step-pin" viewBox="0 0 24 24"><path d="M12 22s8-8.58 8-13.5A8 8 0 1 0 4 8.5C4 13.42 12 22 12 22Z"/><text x="12" y="11.5" text-anchor="middle" font-size="9.5" font-weight="700">2</text></svg>
-        <div class="body"><h3>Scheduled pickup</h3><p>A dedicated vehicle arrives on your route's fixed schedule, every time.</p></div>
+        <div class="body"><h3>Scheduled pickup</h3><p>A dedicated vehicle arrives on your route's fixed schedule. Parts staged before the cutoff are scanned and loaded without a counter handoff, keeping each stop brief and consistent.</p></div>
       </div>
       <div class="step">
         <svg class="step-pin" viewBox="0 0 24 24"><path d="M12 22s8-8.58 8-13.5A8 8 0 1 0 4 8.5C4 13.42 12 22 12 22Z"/><text x="12" y="11.5" text-anchor="middle" font-size="9.5" font-weight="700">3</text></svg>
@@ -443,6 +453,16 @@
       <div class="step">
         <svg class="step-pin" viewBox="0 0 24 24"><path d="M12 22s8-8.58 8-13.5A8 8 0 1 0 4 8.5C4 13.42 12 22 12 22Z"/><text x="12" y="11.5" text-anchor="middle" font-size="9.5" font-weight="700">4</text></svg>
         <div class="body"><h3>Proof &amp; reporting</h3><p>Every drop is logged and timestamped — look it up anytime.</p></div>
+      </div>
+    </div>
+    <div class="onboarding-note">
+      <h3>Organized pickup and drop-off, built into onboarding</h3>
+      <p>During setup, we establish a compact transfer point at each location with labeled inbound and outbound totes and color-coded destination tags. Parts are staged before the cutoff, so every pickup and drop-off stays brief, consistent, and easy to verify.</p>
+      <div class="destination-tags" aria-label="Example color-coded destination tags">
+        <span class="destination-tag blue">A · Store 012</span>
+        <span class="destination-tag orange">B · Store 104</span>
+        <span class="destination-tag green">C · Store 218</span>
+        <span class="destination-tag purple">D · Store 077</span>
       </div>
     </div>
   </div>
